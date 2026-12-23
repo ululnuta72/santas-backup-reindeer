@@ -7,8 +7,8 @@ from pathlib import Path
 
 # The whole entry: a single line that introduces the second-string reindeer.
 ENTRY_LINE = (
-    "Meet Plan Bambi, Santa's backup reindeer, "
-    "stepping in only after Christmas has already gone sideways."
+    "Meet Plan Bambi, Santa's backup reindeer: "
+    "called in only once Christmas goes sideways."
 )
 
 MAX_LENGTH = 160
